@@ -1,17 +1,16 @@
 ### Hi, I'm Loïc (loiCode) 👋
 
-Frontend Developer based in Yaoundé, Cameroon — building with **React**, **Flutter**, and **JavaScript**.
+Full Stack Developer based in Yaoundé, Cameroon — building with **Next.js**, **TypeScript**, and the **MERN** stack (MongoDB, Express, React, Node.js). Also comfortable with Flutter for mobile.
 
-🔭 Currently building small web & mobile projects to sharpen my frontend skills  
-🌱 Learning: React ecosystem, Flutter for cross-platform apps  
-💼 Open to frontend / mobile development opportunities  
+🔭 Currently building full stack web apps with Next.js & TypeScript  
+🌱 Learning: advanced Next.js patterns, Node.js/Express APIs  
+💼 Open to full stack development opportunities  
 🌐 Portfolio: [loicode.com](https://loicode.com)
 
 #### Featured projects
 - **taxijaune** — Frontend of a taxi booking app built with Flutter
 - **chess-calendar** — A chess-themed calendar app
 - **FAMILLI** — Personal project (Dart)
-
 #### Tech stack
 
-`JavaScript` · `React` · `Flutter` / `Dart` · `HTML` · `CSS`
+`JavaScript` · `TypeScript` · `Next.js` · `React` · `Node.js` · `Express` · `MongoDB` · `Flutter`
