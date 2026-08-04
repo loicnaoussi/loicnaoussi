@@ -8,7 +8,7 @@ Frontend Developer based in Yaoundé, Cameroon — building with **React**, **Fl
 🌐 Portfolio: [loicode.com](https://loicode.com)
 
 #### Featured projects
-- **taxi-mozartdev** — Frontend of a taxi booking app built with Flutter
+- **taxijaune** — Frontend of a taxi booking app built with Flutter
 - **chess-calendar** — A chess-themed calendar app
 - **FAMILLI** — Personal project (Dart)
 
