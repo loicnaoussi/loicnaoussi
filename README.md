@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Loïc (loiCode) 👋
 
-<!--
-**loicnaoussi/loicnaoussi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer based in Yaoundé, Cameroon — building with **React**, **Flutter**, and **JavaScript**.
 
-Here are some ideas to get you started:
+🔭 Currently building small web & mobile projects to sharpen my frontend skills  
+🌱 Learning: React ecosystem, Flutter for cross-platform apps  
+💼 Open to frontend / mobile development opportunities  
+🌐 Portfolio: [loicode.com](https://loicode.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured projects
+- **taxi-mozartdev** — Frontend of a taxi booking app built with Flutter
+- **chess-calendar** — A chess-themed calendar app
+- **FAMILLI** — Personal project (Dart)
+
+#### Tech stack
+
+`JavaScript` · `React` · `Flutter` / `Dart` · `HTML` · `CSS`
