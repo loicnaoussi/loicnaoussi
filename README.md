@@ -6,7 +6,6 @@ Full Stack Developer based in Yaoundé, Cameroon — building with **Next.js**, 
 🤝 Contributing to open source at [hiero-hackers](https://github.com/hiero-hackers) — security-conscious tooling for the Hedera ecosystem  
 🌱 Learning: advanced Next.js patterns, Node.js/Express APIs, CI hardening & GitHub App design  
 💼 Open to full stack development opportunities  
-🌐 Portfolio: [loicode.com](https://loicode.com)
 
 #### Featured projects
 - **[repo-doctor](https://github.com/loicnaoussi/repo-doctor)** — CLI that audits a public repo for the basics a first-time contributor needs (license, README, CI), each check backed by tests
