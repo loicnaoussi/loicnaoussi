@@ -4,6 +4,8 @@ I'm an **Aspiring MLOps Engineer** and a **Full-Stack Web & Mobile Developer** f
 **[NassiTech Solutions](https://github.com/nassitechsolutions-startup)**, where I build and ship production software
 for clients: web platforms, mobile money payments, messaging, and the cloud infrastructure behind them.
 
+🌐 **Portfolio: [loicode.netlify.app](https://loicode.netlify.app)**: projects, case studies and my MLOps learning log.
+
 ---
 
 ## About me
